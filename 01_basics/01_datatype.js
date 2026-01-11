@@ -28,3 +28,6 @@ console.log(3
  //object
  console.log(typeof "garima")
  console.log(typeof null)
+
+
+ 
